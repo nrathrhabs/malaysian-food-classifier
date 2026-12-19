@@ -1,0 +1,1 @@
+"""Malaysian food image classifier."""

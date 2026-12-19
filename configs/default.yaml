@@ -1,0 +1,12 @@
+data_dir: data/raw
+output_dir: runs/exp1
+image_size: 224
+batch_size: 32
+epochs: 10
+lr: 0.001
+val_fraction: 0.15
+test_fraction: 0.15
+seed: 42
+backbone: mobilenet_v3_small
+freeze_backbone: true
+num_workers: 2
